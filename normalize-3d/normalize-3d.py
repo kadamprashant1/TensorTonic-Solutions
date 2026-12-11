@@ -10,6 +10,7 @@ def normalize_3d(v: list) -> np.ndarray:
     ans = np.where(v_sqr == 0, 0.0, v_ / v_sqr)
     return ans
 '''
+    optimized
     v_ = np.asarray(v, dtype=float)
     norm = np.linalg.norm(v_)  # Equivalent to np.sqrt(np.sum(v_ ** 2))
     if norm == 0:
